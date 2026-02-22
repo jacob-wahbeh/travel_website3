@@ -1,0 +1,111 @@
+.home-classic {
+    padding-bottom: 40px;
+}
+
+/* Banner Area */
+.banner-wrapper {
+    margin-bottom: 24px;
+}
+
+.banner-title-plate {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.banner-intro {
+    font-size: 18px;
+    color: var(--color-secondary-text);
+    line-height: 1.6;
+}
+
+/* Classic Horizontal Rule */
+hr.classic-rule {
+    border: 0;
+    border-top: var(--border-heavy);
+    margin: 40px auto;
+    width: 90%;
+}
+
+/* Two Column Text Area */
+.two-column-text {
+    display: flex;
+    gap: 40px;
+    align-items: flex-start;
+}
+
+.col-image {
+    flex: 0 0 40%;
+}
+
+.image-caption {
+    font-family: var(--font-body);
+    font-size: 13px;
+    color: var(--color-secondary-text);
+    margin-top: 8px;
+    font-style: italic;
+    border-bottom: 1px solid var(--color-border);
+    padding-bottom: 8px;
+}
+
+.col-text {
+    flex: 1;
+}
+
+.col-text p {
+    margin-bottom: 16px;
+}
+
+.text-link-bold {
+    font-weight: bold;
+    text-transform: uppercase;
+    font-size: 14px;
+    letter-spacing: 0.5px;
+}
+
+/* Offerings Grid */
+.offerings-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 40px;
+}
+
+.offering-card {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.card-top-img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-bottom: var(--border-classic);
+}
+
+.card-body {
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.card-body p {
+    color: var(--color-secondary-text);
+    margin-bottom: 24px;
+    flex: 1;
+}
+
+.card-footer {
+    margin-top: auto;
+}
+
+@media (max-width: 768px) {
+    .two-column-text {
+        flex-direction: column;
+    }
+
+    .offerings-grid {
+        grid-template-columns: 1fr;
+    }
+}

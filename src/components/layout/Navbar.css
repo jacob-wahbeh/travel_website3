@@ -1,0 +1,81 @@
+.navbar-classic {
+    background-color: var(--color-primary);
+    border-bottom: 2px solid var(--color-accent);
+    /* Strict red line */
+    padding: 30px 40px;
+}
+
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    /* Align links to the bottom of the logo */
+}
+
+/* Academic/Book Label Style Logo */
+.brand-logo {
+    font-family: var(--font-heading);
+    font-size: 32px;
+    color: var(--color-text);
+    text-decoration: none;
+    display: flex;
+    flex-direction: column;
+    line-height: 1.1;
+    font-weight: normal;
+    /* No bold modern logos */
+}
+
+.brand-logo:hover {
+    text-decoration: none;
+    /* Never underline the logo */
+    opacity: 0.9;
+}
+
+.brand-sub {
+    font-family: var(--font-body);
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: var(--color-secondary-text);
+    margin-top: 6px;
+}
+
+/* Strict Links */
+.nav-links {
+    display: flex;
+    gap: 24px;
+}
+
+.nav-links a {
+    font-family: var(--font-heading);
+    /* Serif links */
+    font-size: 18px;
+    color: var(--color-secondary-text);
+    text-decoration: none;
+    padding-bottom: 4px;
+}
+
+.nav-links a:hover {
+    color: var(--color-text);
+    text-decoration: underline;
+}
+
+.nav-links a.active {
+    color: var(--color-text);
+    font-weight: bold;
+}
+
+/* Classic websites break on mobile, but we will stack them gracefully */
+@media (max-width: 768px) {
+    .nav-container {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 24px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        /* Just wrap the links if they don't fit */
+        gap: 16px;
+    }
+}

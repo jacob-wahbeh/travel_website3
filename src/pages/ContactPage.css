@@ -1,0 +1,137 @@
+.contact-classic {
+    padding-bottom: 40px;
+}
+
+.directory-split {
+    display: flex;
+    gap: 60px;
+    align-items: flex-start;
+}
+
+/* Form Styles */
+.directory-form {
+    flex: 0 0 55%;
+}
+
+.field-box {
+    padding: 30px;
+    background-color: var(--color-muted-bg);
+    border: var(--border-classic);
+}
+
+.field-box h2 {
+    font-family: var(--font-heading);
+    font-size: 24px;
+    color: var(--color-accent);
+    margin-top: 0;
+    margin-bottom: 24px;
+    border-bottom: 1px solid var(--color-border);
+    padding-bottom: 12px;
+}
+
+.classic-form .form-row {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.classic-form .form-row .form-group {
+    flex: 1;
+    margin-bottom: 0;
+}
+
+.classic-form .form-group {
+    margin-bottom: 20px;
+}
+
+.classic-form label {
+    display: block;
+    font-family: var(--font-body);
+    font-size: 13px;
+    font-weight: bold;
+    color: var(--color-text);
+    margin-bottom: 6px;
+    text-transform: uppercase;
+}
+
+.sharp-input {
+    width: 100%;
+    padding: 10px;
+    border: var(--border-classic);
+    border-radius: 0;
+    /* No rounded corners on inputs */
+    font-family: var(--font-body);
+    font-size: 16px;
+    background-color: var(--color-primary);
+    color: var(--color-text);
+}
+
+.sharp-input:focus {
+    outline: none;
+    border-color: var(--color-text);
+}
+
+/* Info Column Styles */
+.directory-info {
+    flex: 1;
+}
+
+.office-card {
+    border: var(--border-classic);
+    padding: 20px;
+}
+
+.office-card h3 {
+    font-family: var(--font-heading);
+    font-size: 18px;
+    color: var(--color-accent);
+    margin-top: 0;
+    margin-bottom: 12px;
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+.office-card address {
+    font-style: normal;
+    line-height: 1.6;
+    margin-bottom: 16px;
+}
+
+.office-details p {
+    margin: 4px 0;
+    font-size: 14px;
+}
+
+/* Hours Table */
+.hours-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+}
+
+.hours-table td {
+    padding: 8px 0;
+    border-bottom: 1px dotted var(--color-border);
+}
+
+.hours-table tr:last-child td {
+    border-bottom: none;
+}
+
+@media (max-width: 768px) {
+    .directory-split {
+        flex-direction: column;
+        gap: 40px;
+    }
+
+    .directory-form,
+    .directory-info {
+        flex: 1 1 100%;
+        width: 100%;
+    }
+
+    .classic-form .form-row {
+        flex-direction: column;
+        gap: 20px;
+    }
+}

@@ -1,0 +1,210 @@
+:root {
+  /* Option 6 Heritage & Classic Palette */
+  --color-primary: #FFFFFF;
+  --color-text: #000000;
+  --color-accent: #8B0000;
+  /* Heritage Crimson */
+  --color-secondary-text: #4A4A4A;
+  /* Slate Gray */
+  --color-muted-bg: #F5F5F0;
+  /* Pale Stone */
+  --color-border: #CCCCCC;
+
+  /* Classic System Typography - NO WEB FONTS */
+  --font-heading: Georgia, "Times New Roman", Times, serif;
+  --font-body: Arial, Helvetica, sans-serif;
+
+  /* Strict, Traditional Formatting */
+  --spacing-section: 60px;
+  --container-max-width: 1000px;
+  /* Force the boxed format */
+  --border-radius-btn: 0px;
+  /* Absolutely sharp edges */
+  --border-radius-card: 0px;
+
+  /* Hard borders, ZERO floating shadows */
+  --shadow-soft: none;
+  --shadow-hover: none;
+  --border-classic: 1px solid var(--color-border);
+  --border-heavy: 2px solid var(--color-accent);
+  --transition-smooth: all 0.2s ease-in-out;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--color-muted-bg);
+  /* The outside is stone */
+  color: var(--color-text);
+  font-family: var(--font-body);
+  line-height: 1.6;
+  font-size: 16px;
+  /* Traditional, smaller base font size */
+  text-rendering: optimizeLegibility;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-heading);
+  color: var(--color-text);
+  line-height: 1.2;
+  margin-bottom: 0.5em;
+  /* Tighter heading margins */
+  font-weight: normal;
+  /* Classic print style */
+}
+
+h1 {
+  font-size: 36px;
+  border-bottom: var(--border-heavy);
+  padding-bottom: 10px;
+  margin-bottom: 20px;
+}
+
+h2 {
+  font-size: 28px;
+}
+
+h3 {
+  font-size: 22px;
+}
+
+/* The Main Boxed Layout */
+.app-container {
+  max-width: var(--container-max-width);
+  margin: 0 auto;
+  background-color: var(--color-primary);
+  /* The inside is white */
+  min-height: 100vh;
+  border-left: 1px solid #DDDDDD;
+  border-right: 1px solid #DDDDDD;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  /* Only cast a shadow OUTSIDE the box */
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+p {
+  margin-bottom: 1em;
+}
+
+/* Links */
+a {
+  color: var(--color-accent);
+  text-decoration: none;
+  transition: var(--transition-smooth);
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* Utilitarian Buttons */
+.btn-primary {
+  display: inline-block;
+  padding: 10px 20px;
+  background-color: var(--color-accent);
+  color: var(--color-primary);
+  font-family: var(--font-body);
+  font-weight: bold;
+  font-size: 14px;
+  text-transform: uppercase;
+  border: var(--border-classic);
+  border-radius: 0;
+  text-decoration: none;
+  cursor: pointer;
+  text-align: center;
+  transition: var(--transition-smooth);
+}
+
+.btn-primary:hover {
+  background-color: var(--color-primary);
+  color: var(--color-accent);
+  border: 1px solid var(--color-accent);
+  text-decoration: none;
+}
+
+.btn-secondary {
+  display: inline-block;
+  padding: 10px 20px;
+  background-color: var(--color-muted-bg);
+  color: var(--color-text);
+  font-family: var(--font-body);
+  font-weight: bold;
+  font-size: 14px;
+  text-transform: uppercase;
+  border: var(--border-classic);
+  border-radius: 0;
+  text-decoration: none;
+  cursor: pointer;
+  text-align: center;
+  transition: var(--transition-smooth);
+}
+
+.btn-secondary:hover {
+  background-color: var(--color-border);
+  text-decoration: none;
+}
+
+/* Base Utility Classes */
+.container {
+  padding: 0 40px;
+  /* Inside padding for the box */
+  margin: 0 auto;
+  max-width: 100%;
+  /* Take up the full width of the app-container */
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding: 0 20px;
+  }
+}
+
+.section-spacing {
+  margin-top: var(--spacing-section);
+  margin-bottom: var(--spacing-section);
+}
+
+.bg-muted {
+  background-color: var(--color-muted-bg);
+  padding: 40px;
+  border: var(--border-classic);
+}
+
+.text-center {
+  text-align: center;
+}
+
+/* Sharp Edges Required */
+.sharp-img {
+  border-radius: 0;
+  border: var(--border-classic);
+  padding: 4px;
+  /* Classic photo matte */
+  background: var(--color-primary);
+}
+
+.sharp-card {
+  border: var(--border-classic);
+  background-color: var(--color-primary);
+  border-radius: 0;
+}

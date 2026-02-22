@@ -1,0 +1,205 @@
+.gallery-classic {
+    padding-bottom: 40px;
+}
+
+.archive-header-plate {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+/* Classic File Tabs instead of Pills */
+.archive-filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0;
+    margin-top: 30px;
+    border-bottom: var(--border-heavy);
+    /* Rest on a solid line */
+}
+
+.filter-tab {
+    background: var(--color-muted-bg);
+    color: var(--color-secondary-text);
+    border: 1px solid var(--color-border);
+    border-bottom: none;
+    /* Connect to the line below */
+    padding: 8px 16px;
+    font-family: var(--font-body);
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-right: 4px;
+    transition: background-color 0.2s;
+    text-transform: uppercase;
+}
+
+.filter-tab:hover {
+    background: var(--color-border);
+    color: var(--color-text);
+}
+
+.filter-tab.active {
+    background: var(--color-accent);
+    color: var(--color-primary);
+    border-color: var(--color-accent);
+}
+
+/* Rigid Square Grid */
+.archive-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.archive-item {
+    position: relative;
+    cursor: pointer;
+    background-color: var(--color-primary);
+    display: flex;
+    flex-direction: column;
+}
+
+.archive-item img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    /* Force perfect squares */
+    object-fit: cover;
+    display: block;
+}
+
+.archive-item:hover {
+    border-color: var(--color-text);
+    /* Simple hover state, no zooming */
+}
+
+.archive-label {
+    padding: 8px;
+    font-family: var(--font-body);
+    font-size: 12px;
+    color: var(--color-text);
+    background-color: var(--color-muted-bg);
+    border-top: var(--border-classic);
+    text-align: center;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+/* Basic Lightbox (Boxed, not edge-to-edge) */
+.basic-lightbox {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.85);
+    /* Dark, but not a blur */
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px;
+}
+
+.lightbox-content-box {
+    background: var(--color-primary);
+    border: var(--border-classic);
+    max-width: 900px;
+    width: 100%;
+    max-height: 90vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.lightbox-image-wrapper {
+    padding: 20px;
+    background: var(--color-muted-bg);
+    border-bottom: var(--border-classic);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex: 1;
+    min-height: 0;
+    /* allows shrinking */
+}
+
+.lightbox-image-wrapper img {
+    max-width: 100%;
+    max-height: 50vh;
+    /* keep it from overflowing vertically */
+    object-fit: contain;
+    box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.2);
+    /* A classic photo shadow inside the box */
+}
+
+.lightbox-caption-plate {
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+}
+
+.lightbox-caption-plate h3 {
+    font-family: var(--font-heading);
+    margin: 0 0 8px 0;
+    border-bottom: none;
+    font-size: 20px;
+}
+
+.lightbox-caption-plate p {
+    font-family: var(--font-body);
+    color: var(--color-secondary-text);
+    margin: 0;
+    font-size: 14px;
+}
+
+.close-btn {
+    padding: 6px 12px;
+    font-size: 12px;
+}
+
+.lightbox-nav-btn {
+    background: var(--color-primary);
+    color: var(--color-text);
+    border: var(--border-classic);
+    width: 40px;
+    height: 40px;
+    font-size: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    margin: 0 20px;
+}
+
+.lightbox-nav-btn:hover {
+    background: var(--color-text);
+    color: var(--color-primary);
+}
+
+@media (max-width: 768px) {
+    .basic-lightbox {
+        padding: 10px;
+    }
+
+    .lightbox-content-box {
+        width: 100%;
+    }
+
+    .lightbox-caption-plate {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 16px;
+    }
+
+    .lightbox-nav-btn {
+        position: absolute;
+        bottom: 20px;
+        margin: 0;
+    }
+
+    .lightbox-nav-btn.prev {
+        left: 20px;
+    }
+
+    .lightbox-nav-btn.next {
+        right: 20px;
+    }
+}
